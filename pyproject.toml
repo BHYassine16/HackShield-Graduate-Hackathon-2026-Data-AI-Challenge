@@ -1,0 +1,11 @@
+[project]
+name = "vericlaim-neuvex"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["jsonschema>=4.0"]
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+pdf = ["pypdf"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
