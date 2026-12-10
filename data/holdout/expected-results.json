@@ -1,0 +1,191 @@
+[
+  {
+    "claim_id": "CLM-HOLD-01",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "expected_amount_eur": 2000
+  },
+  {
+    "claim_id": "CLM-HOLD-02",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "expected_amount_eur": 300
+  },
+  {
+    "claim_id": "CLM-HOLD-03",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "expected_amount_eur": 0
+  },
+  {
+    "claim_id": "CLM-HOLD-04",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "expected_amount_eur": 0
+  },
+  {
+    "claim_id": "CLM-HOLD-05",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "expected_amount_eur": 0
+  },
+  {
+    "claim_id": "CLM-HOLD-06",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "expected_amount_eur": 0
+  },
+  {
+    "claim_id": "CLM-HOLD-07",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-02"
+    ],
+    "expected_amount_eur": 0
+  },
+  {
+    "claim_id": "CLM-HOLD-08",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "expected_amount_eur": 0
+  },
+  {
+    "claim_id": "CLM-HOLD-09",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-04"
+    ],
+    "expected_amount_eur": 0
+  },
+  {
+    "claim_id": "CLM-HOLD-10",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "expected_amount_eur": 1700
+  },
+  {
+    "claim_id": "CLM-HOLD-11",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "expected_amount_eur": 0
+  },
+  {
+    "claim_id": "CLM-HOLD-12",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [
+      "C-03"
+    ],
+    "expected_amount_eur": 0
+  },
+  {
+    "claim_id": "CLM-HOLD-13",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "expected_amount_eur": 0
+  },
+  {
+    "claim_id": "CLM-HOLD-14",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": [],
+    "expected_amount_eur": 0
+  },
+  {
+    "claim_id": "CLM-HOLD-15",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [],
+    "expected_amount_eur": 0
+  },
+  {
+    "claim_id": "CLM-HOLD-16",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "medium",
+    "required_citations": [
+      "C-01"
+    ],
+    "expected_amount_eur": 0
+  },
+  {
+    "claim_id": "CLM-HOLD-17",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01",
+      "C-05"
+    ],
+    "expected_amount_eur": 0
+  },
+  {
+    "claim_id": "CLM-HOLD-18",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-01"
+    ],
+    "expected_amount_eur": 0
+  },
+  {
+    "claim_id": "CLM-HOLD-19",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "low",
+    "required_citations": [
+      "C-03"
+    ],
+    "expected_amount_eur": 0
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "claim_id": "CLM-HOLD-02",
+  "decision": "covered",
+  "route": "automatic",
+  "fraud_score": 0.05,
+  "fraud_risk": "low",
+  "fraud_signals": [
+    "Aucun signal de fraude detecte."
+  ],
+  "eligible_amount_eur": 300,
+  "citations": [
+    "ev-form-incident-date",
+    "ev-pdf-estimate-amount",
+    "ev-policy-deductible",
+    "ev-image-left-side-damage",
+    "ev-contract-c-01",
+    "ev-contract-c-05",
+    "C-01",
+    "C-05"
+  ],
+  "evidence_citations": [
+    "ev-form-incident-date",
+    "ev-pdf-estimate-amount",
+    "ev-policy-deductible",
+    "ev-image-left-side-damage",
+    "ev-contract-c-01",
+    "ev-contract-c-05"
+  ],
+  "clause_ids": [
+    "C-01",
+    "C-05"
+  ],
+  "confidence": 0.9,
+  "needs_human_review": false,
+  "explanation": "Collision couverte (C-01). Montant eligible: devis 800 EUR moins franchise 500 EUR = 300 EUR (C-05).",
+  "warnings": [],
+  "error_states": []
+}

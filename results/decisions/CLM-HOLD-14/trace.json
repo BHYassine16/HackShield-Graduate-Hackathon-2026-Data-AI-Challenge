@@ -1,0 +1,19 @@
+{
+  "timings_ms": {
+    "validation": 0.03
+  },
+  "calls": {
+    "validation": 1
+  },
+  "failures": {
+    "validation": 1
+  },
+  "errors": [
+    {
+      "agent": "validation",
+      "state": "invalid_input",
+      "message": "incident.date manquante ou invalide (format ISO AAAA-MM-JJ attendu)."
+    }
+  ],
+  "total_ms": 0.121
+}

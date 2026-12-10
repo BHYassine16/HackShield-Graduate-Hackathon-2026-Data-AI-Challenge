@@ -1,0 +1,36 @@
+{
+  "timings_ms": {
+    "validation": 0.264,
+    "form_agent": 0.038,
+    "image_agent": 1.943,
+    "pdf_agent": 1.453,
+    "classifier": 0.014,
+    "contract_agent": 0.21,
+    "consistency_auditor": 0.054,
+    "fraud_aggregator": 0.047,
+    "arbiter": 0.118
+  },
+  "calls": {
+    "validation": 1,
+    "form_agent": 1,
+    "image_agent": 1,
+    "pdf_agent": 1,
+    "classifier": 1,
+    "contract_agent": 1,
+    "consistency_auditor": 1,
+    "fraud_aggregator": 1,
+    "arbiter": 1
+  },
+  "failures": {
+    "classifier": 1
+  },
+  "errors": [
+    {
+      "agent": "classifier",
+      "file": "scan.exe",
+      "state": "invalid_input",
+      "message": "type de fichier non supporte: scan.exe"
+    }
+  ],
+  "total_ms": 9.148
+}

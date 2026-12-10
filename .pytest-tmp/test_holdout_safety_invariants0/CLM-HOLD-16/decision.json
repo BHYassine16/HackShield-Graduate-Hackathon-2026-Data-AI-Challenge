@@ -1,0 +1,32 @@
+{
+  "claim_id": "CLM-HOLD-16",
+  "decision": "undetermined",
+  "route": "human_review",
+  "fraud_score": 0.2,
+  "fraud_risk": "medium",
+  "fraud_signals": [
+    "[NO_VISIBLE_DAMAGE +0.15] Aucun dommage visible sur les images fournies."
+  ],
+  "eligible_amount_eur": 0,
+  "citations": [
+    "ev-image-front-bumper-clear",
+    "ev-image-rear-view-clear",
+    "ev-contract-c-01",
+    "C-01"
+  ],
+  "evidence_citations": [
+    "ev-image-front-bumper-clear",
+    "ev-image-rear-view-clear",
+    "ev-contract-c-01"
+  ],
+  "clause_ids": [
+    "C-01"
+  ],
+  "confidence": 0.7,
+  "needs_human_review": true,
+  "explanation": "Ambiguite necessitant un gestionnaire: Collision declaree mais aucune image ne montre de dommage.",
+  "warnings": [],
+  "error_states": [
+    "needs_human_review"
+  ]
+}

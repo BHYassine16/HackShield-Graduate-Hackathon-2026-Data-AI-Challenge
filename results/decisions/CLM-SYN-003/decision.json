@@ -1,0 +1,46 @@
+{
+  "claim_id": "CLM-SYN-003",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud_score": 0.85,
+  "fraud_risk": "high",
+  "fraud_signals": [
+    "[AMOUNT_MISMATCH +0.25] Ecart entre le montant declare et le devis.",
+    "[AMOUNT_GROSSLY_INFLATED +0.15] Montant declare superieur a 3x le devis.",
+    "[ESTIMATE_BEFORE_INCIDENT +0.25] Devis date avant le sinistre declare.",
+    "[UNWITNESSED_NARRATIVE +0.10] Description evoquant un incident nocturne ou non confirme.",
+    "[HIGH_AMOUNT +0.05] Montant declare eleve (> 5000 EUR)."
+  ],
+  "eligible_amount_eur": 0,
+  "citations": [
+    "ev-form-claimed-amount",
+    "ev-pdf-estimate-amount",
+    "ev-pdf-estimate-date",
+    "ev-form-incident-date",
+    "ev-form-description",
+    "ev-contract-c-04",
+    "ev-contract-c-01",
+    "C-04",
+    "C-01"
+  ],
+  "evidence_citations": [
+    "ev-form-claimed-amount",
+    "ev-pdf-estimate-amount",
+    "ev-pdf-estimate-date",
+    "ev-form-incident-date",
+    "ev-form-description",
+    "ev-contract-c-04",
+    "ev-contract-c-01"
+  ],
+  "clause_ids": [
+    "C-04",
+    "C-01"
+  ],
+  "confidence": 0.89,
+  "needs_human_review": true,
+  "explanation": "Incoherences ou signaux de risque detectes; verification humaine requise. Aucune conclusion de fraude n'est portee automatiquement. Elements: Devis date du 2026-11-18, anterieur au sinistre declare du 2026-11-25. | Montant declare (9800 EUR) different du devis (1850 EUR), rapport x5.3. | [AMOUNT_MISMATCH +0.25] Ecart entre le montant declare et le devis. | [AMOUNT_GROSSLY_INFLATED +0.15] Montant declare superieur a 3x le devis. | [ESTIMATE_BEFORE_INCIDENT +0.25] Devis date avant le sinistre declare. | [UNWITNESSED_NARRATIVE +0.10] Description evoquant un incident nocturne ou non confirme. | [HIGH_AMOUNT +0.05] Montant declare eleve (> 5000 EUR).",
+  "warnings": [],
+  "error_states": [
+    "needs_human_review"
+  ]
+}

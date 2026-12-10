@@ -1,0 +1,34 @@
+{
+  "timings_ms": {
+    "validation": 0.154,
+    "form_agent": 0.03,
+    "image_agent": 1.521,
+    "pdf_agent": 0.896,
+    "contract_agent": 0.139,
+    "consistency_auditor": 0.04,
+    "fraud_aggregator": 0.035,
+    "arbiter": 0.059
+  },
+  "calls": {
+    "validation": 1,
+    "form_agent": 1,
+    "image_agent": 1,
+    "pdf_agent": 1,
+    "contract_agent": 1,
+    "consistency_auditor": 1,
+    "fraud_aggregator": 1,
+    "arbiter": 1
+  },
+  "failures": {
+    "image_agent": 1
+  },
+  "errors": [
+    {
+      "agent": "image_agent",
+      "file": "broken.svg",
+      "state": "low_quality",
+      "message": "Image illisible (broken.svg): no element found: line 1, column 62"
+    }
+  ],
+  "total_ms": 5.202
+}

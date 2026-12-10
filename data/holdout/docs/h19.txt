@@ -1,0 +1,5 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: h19
+Vehicule: modele fictif VC-01
+Montant total TTC: 1100 EUR
+Date du devis: 2026-10-13

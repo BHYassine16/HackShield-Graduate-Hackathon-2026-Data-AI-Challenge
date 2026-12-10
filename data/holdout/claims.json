@@ -1,0 +1,283 @@
+[
+  {
+    "claim_id": "CLM-HOLD-01",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "type": "collision",
+      "description": "Rear-end contact in traffic.",
+      "date": "2026-10-05"
+    },
+    "estimated_amount_eur": 2300,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "docs/h01.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-02",
+    "policy_id": "POL-SYN-AUTO-002",
+    "incident": {
+      "type": "collision",
+      "description": "Door scraped by a cart.",
+      "date": "2026-09-12"
+    },
+    "estimated_amount_eur": 800,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "docs/h02.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-03",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "type": "collision",
+      "description": "Minor bump in a car park.",
+      "date": "2026-08-20"
+    },
+    "estimated_amount_eur": 250,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "docs/h03.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-04",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "type": "collision",
+      "description": "Collision at a junction.",
+      "date": "2026-10-15"
+    },
+    "estimated_amount_eur": 1500,
+    "attachments": [],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-05",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "type": "collision",
+      "description": "Collision at a junction.",
+      "date": "2026-10-16"
+    },
+    "estimated_amount_eur": 1500,
+    "attachments": [
+      "docs/h05.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-06",
+    "policy_id": "POL-SYN-AUTO-003",
+    "incident": {
+      "type": "collision",
+      "description": "Collision before policy start.",
+      "date": "2026-05-20"
+    },
+    "estimated_amount_eur": 1200,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "docs/h06.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-07",
+    "policy_id": "POL-SYN-AUTO-002",
+    "incident": {
+      "type": "mechanical_failure",
+      "description": "Gearbox failure on the highway.",
+      "date": "2026-10-02"
+    },
+    "estimated_amount_eur": 2100,
+    "attachments": [
+      "docs/h07.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-08",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "type": "collision",
+      "description": "Side impact in a car park.",
+      "date": "2026-10-20"
+    },
+    "estimated_amount_eur": 1500,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "docs/h08.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-09",
+    "policy_id": "POL-SYN-AUTO-002",
+    "incident": {
+      "type": "collision",
+      "description": "Side impact on a roundabout.",
+      "date": "2026-10-22"
+    },
+    "estimated_amount_eur": 4000,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "docs/h09.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-10",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "type": "collision",
+      "description": "Lateral impact while parking.",
+      "date": "2026-11-02"
+    },
+    "estimated_amount_eur": 2700,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "docs/h10.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-11",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "type": "collision",
+      "description": "Collision at a junction.",
+      "date": "2026-10-25"
+    },
+    "estimated_amount_eur": 1300,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "docs/est-corrupt.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-12",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "type": "collision",
+      "description": "Collision at a junction.",
+      "date": "2026-10-26"
+    },
+    "estimated_amount_eur": 1300,
+    "attachments": [
+      "docs/broken.svg",
+      "docs/h12.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-13",
+    "policy_id": "POL-XXX-UNKNOWN",
+    "incident": {
+      "type": "collision",
+      "description": "Collision at a junction.",
+      "date": "2026-10-27"
+    },
+    "estimated_amount_eur": 1300,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "docs/h13.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-14",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "type": "collision",
+      "description": "Collision at a junction."
+    },
+    "estimated_amount_eur": 1300,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "docs/h14.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-15",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "type": "theft",
+      "description": "Vehicle stolen from a private car park.",
+      "date": "2026-10-28"
+    },
+    "estimated_amount_eur": 6000,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "docs/h15.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-16",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "type": "collision",
+      "description": "Collision reported by owner.",
+      "date": "2026-10-29"
+    },
+    "estimated_amount_eur": 900,
+    "attachments": [
+      "../sample-claim/damage-front-bumper.svg",
+      "../sample-claim/damage-rear-view.svg",
+      "docs/h16.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-17",
+    "policy_id": "POL-SYN-AUTO-003",
+    "incident": {
+      "type": "collision",
+      "description": "Major collision on a ring road.",
+      "date": "2026-11-10"
+    },
+    "estimated_amount_eur": 9500,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "docs/h17.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-18",
+    "policy_id": "POL-SYN-AUTO-004",
+    "incident": {
+      "type": "collision",
+      "description": "Collision at a junction.",
+      "date": "2026-10-10"
+    },
+    "estimated_amount_eur": 1800,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "docs/h18.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-19",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "type": "collision",
+      "description": "Collision at a junction.",
+      "date": "2026-10-12"
+    },
+    "estimated_amount_eur": 1100,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "docs/h19.txt",
+      "docs/scan.exe"
+    ],
+    "reported_by": "policyholder"
+  }
+]

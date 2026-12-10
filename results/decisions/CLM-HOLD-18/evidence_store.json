@@ -1,0 +1,202 @@
+{
+  "claim_id": "CLM-HOLD-18",
+  "domain": "auto",
+  "evidences": [
+    {
+      "evidence_id": "ev-form-incident-date",
+      "source_type": "form",
+      "source_ref": "claim#CLM-HOLD-18/incident/date",
+      "claim": "La date du sinistre declaree est le 2026-10-10.",
+      "confidence": 1.0,
+      "attributes": {
+        "incident_date": "2026-10-10"
+      }
+    },
+    {
+      "evidence_id": "ev-form-incident-type",
+      "source_type": "form",
+      "source_ref": "claim#CLM-HOLD-18/incident/type",
+      "claim": "Le type de sinistre declare est: collision.",
+      "confidence": 1.0,
+      "attributes": {
+        "incident_type": "collision"
+      }
+    },
+    {
+      "evidence_id": "ev-form-claimed-amount",
+      "source_type": "form",
+      "source_ref": "claim#CLM-HOLD-18/estimated_amount_eur",
+      "claim": "Le montant estime declare est de 1800 EUR.",
+      "confidence": 1.0,
+      "attributes": {
+        "claimed_amount_eur": 1800
+      }
+    },
+    {
+      "evidence_id": "ev-form-description",
+      "source_type": "form",
+      "source_ref": "claim#CLM-HOLD-18/incident/description",
+      "claim": "Description declaree: Collision at a junction.",
+      "confidence": 1.0,
+      "attributes": {
+        "description": "Collision at a junction."
+      }
+    },
+    {
+      "evidence_id": "ev-policy-coverage",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-004#coverage",
+      "claim": "La police POL-SYN-AUTO-004 couvre: third_party_liability.",
+      "confidence": 0.95,
+      "attributes": {
+        "policy_id": "POL-SYN-AUTO-004",
+        "coverage": [
+          "third_party_liability"
+        ]
+      }
+    },
+    {
+      "evidence_id": "ev-policy-deductible",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-004#deductible_eur",
+      "claim": "La franchise de la police est de 0 EUR.",
+      "confidence": 0.95,
+      "attributes": {
+        "deductible_eur": 0
+      }
+    },
+    {
+      "evidence_id": "ev-policy-period",
+      "source_type": "contract",
+      "source_ref": "POL-SYN-AUTO-004#effective",
+      "claim": "La police est valide du 2026-01-01 au 2026-12-31.",
+      "confidence": 0.95,
+      "attributes": {
+        "effective_from": "2026-01-01",
+        "effective_to": "2026-12-31"
+      }
+    },
+    {
+      "evidence_id": "ev-image-left-side-damage",
+      "source_type": "image",
+      "source_ref": "damage-left-side.svg#damage-region",
+      "claim": "L'image montre un dommage visible: portiere avant gauche.",
+      "confidence": 0.9,
+      "attributes": {
+        "zone": "portiere avant gauche",
+        "severity": "moderate",
+        "damage_visible": true
+      }
+    },
+    {
+      "evidence_id": "ev-pdf-estimate-amount",
+      "source_type": "pdf",
+      "source_ref": "h18.txt#Montant total TTC",
+      "claim": "Le devis de reparation indique un montant de 1800 EUR TTC.",
+      "confidence": 0.99,
+      "attributes": {
+        "amount_eur": 1800
+      }
+    },
+    {
+      "evidence_id": "ev-pdf-estimate-date",
+      "source_type": "pdf",
+      "source_ref": "h18.txt#Date du devis",
+      "claim": "Le devis est date du 2026-10-11.",
+      "confidence": 0.95,
+      "attributes": {
+        "estimate_date": "2026-10-11"
+      }
+    },
+    {
+      "evidence_id": "ev-contract-c-01",
+      "source_type": "contract",
+      "source_ref": "auto-policy-synthetic.md#C-01",
+      "claim": "C-01 (Collision damage): Collision damage is covered when the incident occurs between the policy effective dates and the reported damage is consistent with the declared event.",
+      "confidence": 0.95,
+      "attributes": {
+        "clause_id": "C-01",
+        "title": "Collision damage",
+        "kind": "coverage",
+        "applies": false,
+        "reason": "garantie collision non applicable (type, garantie ou periode)",
+        "retrieval_score": 0.067
+      }
+    },
+    {
+      "evidence_id": "ev-contract-c-02",
+      "source_type": "contract",
+      "source_ref": "auto-policy-synthetic.md#C-02",
+      "claim": "C-02 (Mechanical failure): Mechanical failure without an insured collision is excluded from `collision_damage` coverage.",
+      "confidence": 0.95,
+      "attributes": {
+        "clause_id": "C-02",
+        "title": "Mechanical failure",
+        "kind": "exclusion",
+        "applies": false,
+        "reason": "pas de panne mecanique declaree",
+        "retrieval_score": 0.111
+      }
+    },
+    {
+      "evidence_id": "ev-contract-c-03",
+      "source_type": "contract",
+      "source_ref": "auto-policy-synthetic.md#C-03",
+      "claim": "C-03 (Evidence requirement): The claimant must provide a description of the incident and reasonable evidence of the damage. Missing evidence does not prove fraud; it requires human review.",
+      "confidence": 0.95,
+      "attributes": {
+        "clause_id": "C-03",
+        "title": "Evidence requirement",
+        "kind": "evidence_requirement",
+        "applies": false,
+        "reason": "pieces justificatives presentes",
+        "retrieval_score": 0.0
+      }
+    },
+    {
+      "evidence_id": "ev-contract-c-04",
+      "source_type": "contract",
+      "source_ref": "auto-policy-synthetic.md#C-04",
+      "claim": "C-04 (Fraud review): Material contradictions between the declared date, the damage description, the repair estimate and available history require a fraud review. A fraud signal is not, by itself, proof of fraud.",
+      "confidence": 0.95,
+      "attributes": {
+        "clause_id": "C-04",
+        "title": "Fraud review",
+        "kind": "fraud_review",
+        "applies": false,
+        "reason": "aucune contradiction materielle",
+        "retrieval_score": 0.0
+      }
+    },
+    {
+      "evidence_id": "ev-contract-c-05",
+      "source_type": "contract",
+      "source_ref": "auto-policy-synthetic.md#C-05",
+      "claim": "C-05 (Deductible): When a covered claim is accepted, the deductible stated in the policy is subtracted from the eligible repair amount.",
+      "confidence": 0.95,
+      "attributes": {
+        "clause_id": "C-05",
+        "title": "Deductible",
+        "kind": "deductible",
+        "applies": false,
+        "reason": "franchise a deduire si le sinistre est accepte",
+        "retrieval_score": 0.0
+      }
+    }
+  ],
+  "fraud": {
+    "score": 0.05,
+    "risk_level": "low",
+    "signal_codes": [],
+    "signal_refs": {},
+    "signals": [
+      "Aucun signal de fraude detecte."
+    ]
+  },
+  "consistency": {
+    "status": "consistent",
+    "issues": [],
+    "issue_codes": [],
+    "issue_refs": {}
+  }
+}

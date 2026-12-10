@@ -1,0 +1,21 @@
+{
+  "timings_ms": {
+    "validation": 0.047,
+    "form_agent": 0.079,
+    "contract_agent": 0.239,
+    "consistency_auditor": 0.059,
+    "fraud_aggregator": 0.057,
+    "arbiter": 0.074
+  },
+  "calls": {
+    "validation": 1,
+    "form_agent": 1,
+    "contract_agent": 1,
+    "consistency_auditor": 1,
+    "fraud_aggregator": 1,
+    "arbiter": 1
+  },
+  "failures": {},
+  "errors": [],
+  "total_ms": 3.607
+}

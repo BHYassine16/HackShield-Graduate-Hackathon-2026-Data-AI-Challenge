@@ -1,0 +1,34 @@
+{
+  "timings_ms": {
+    "validation": 0.12,
+    "form_agent": 0.022,
+    "image_agent": 1.103,
+    "pdf_agent": 0.951,
+    "contract_agent": 0.156,
+    "consistency_auditor": 0.048,
+    "fraud_aggregator": 0.039,
+    "arbiter": 0.086
+  },
+  "calls": {
+    "validation": 1,
+    "form_agent": 1,
+    "image_agent": 1,
+    "pdf_agent": 1,
+    "contract_agent": 1,
+    "consistency_auditor": 1,
+    "fraud_aggregator": 1,
+    "arbiter": 1
+  },
+  "failures": {
+    "pdf_agent": 1
+  },
+  "errors": [
+    {
+      "agent": "pdf_agent",
+      "file": "est-corrupt.txt",
+      "state": "low_quality",
+      "message": "Document illisible (encodage invalide): est-corrupt.txt"
+    }
+  ],
+  "total_ms": 5.102
+}

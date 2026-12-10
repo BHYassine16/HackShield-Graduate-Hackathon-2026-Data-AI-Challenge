@@ -1,0 +1,29 @@
+{
+  "claim_id": "CLM-HOLD-14",
+  "domain": "auto",
+  "evidences": [
+    {
+      "evidence_id": "ev-form-pipeline-error",
+      "source_type": "form",
+      "source_ref": "pipeline",
+      "claim": "incident.date manquante ou invalide (format ISO AAAA-MM-JJ attendu).",
+      "confidence": 1.0,
+      "attributes": {
+        "pipeline_state": "invalid_input"
+      }
+    }
+  ],
+  "fraud": {
+    "score": 0.0,
+    "signals": [
+      "Analyse de fraude non effectuee."
+    ],
+    "risk_level": "unknown"
+  },
+  "consistency": {
+    "status": "ambiguous",
+    "issues": [],
+    "issue_codes": [],
+    "issue_refs": {}
+  }
+}

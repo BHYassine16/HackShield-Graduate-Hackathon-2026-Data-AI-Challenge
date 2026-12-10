@@ -1,0 +1,37 @@
+{
+  "claim_id": "CLM-HOLD-09",
+  "decision": "undetermined",
+  "route": "fraud_review",
+  "fraud_score": 0.45,
+  "fraud_risk": "medium",
+  "fraud_signals": [
+    "[AMOUNT_MISMATCH +0.25] Ecart entre le montant declare et le devis.",
+    "[AMOUNT_GROSSLY_INFLATED +0.15] Montant declare superieur a 3x le devis."
+  ],
+  "eligible_amount_eur": 0,
+  "citations": [
+    "ev-form-claimed-amount",
+    "ev-pdf-estimate-amount",
+    "ev-contract-c-04",
+    "ev-contract-c-01",
+    "C-04",
+    "C-01"
+  ],
+  "evidence_citations": [
+    "ev-form-claimed-amount",
+    "ev-pdf-estimate-amount",
+    "ev-contract-c-04",
+    "ev-contract-c-01"
+  ],
+  "clause_ids": [
+    "C-04",
+    "C-01"
+  ],
+  "confidence": 0.73,
+  "needs_human_review": true,
+  "explanation": "Incoherences ou signaux de risque detectes; verification humaine requise. Aucune conclusion de fraude n'est portee automatiquement. Elements: Montant declare (4000 EUR) different du devis (1200 EUR), rapport x3.3. | [AMOUNT_MISMATCH +0.25] Ecart entre le montant declare et le devis. | [AMOUNT_GROSSLY_INFLATED +0.15] Montant declare superieur a 3x le devis.",
+  "warnings": [],
+  "error_states": [
+    "needs_human_review"
+  ]
+}
